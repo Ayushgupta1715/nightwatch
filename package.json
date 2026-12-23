@@ -1,0 +1,39 @@
+{
+  "name": "nightwatch",
+  "version": "1.0.0",
+  "description": "Autonomous overnight code-quality & debt-remediation crew built on Future AGI Omega, Sonar Tirion, and SonarQube Cloud.",
+  "type": "module",
+  "main": "dist/src/cli.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "shift:once": "tsx src/cli.ts once",
+    "shift": "tsx src/cli.ts shift",
+    "status": "tsx src/cli.ts status",
+    "report": "tsx src/cli.ts report",
+    "crash-test": "tsx src/cli.ts crash-test"
+  },
+  "keywords": [
+    "omega",
+    "tirion",
+    "sonarqube",
+    "ai-agents",
+    "night-shift",
+    "wemakedevs"
+  ],
+  "author": "Ayush Gupta",
+  "license": "MIT",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

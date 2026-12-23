@@ -1,0 +1,12 @@
+2026-12-23 13:02:11 IST | system     | === NightWatch Shift shift-2026-12-23-mxztekf6 ===
+2026-12-23 13:02:11 IST | system     | Target duration=6.25h | cycle interval=30m | model=qwen2.5-coder:1.5b | tirion=C:\Users\hp\AppData\Local\Programs\tirion\tirion.exe
+2026-12-23 13:02:12 IST | scout      | Cycle #1: SonarQube=NOT_CONFIGURED (open=0), localAudit=1, newlyQueued=1
+2026-12-23 13:02:22 IST | planner    | Planned local:todo-marker:target-app/src/formatters.ts:24: To fix the issue, add a check before formatting the fractional digits to ensure they are non-negative.
+2026-12-23 13:02:22 IST | tirion     | Dispatching local:todo-marker:target-app/src/formatters.ts:24 (attempt 1/2) via Omega SubagentSupervisor.
+2026-12-23 13:05:20 IST | tirion     | Tirion session subagent_session_305ab4b1-a45c-437a-a9bd-1807981eb23a finished in 178s.
+2026-12-23 13:05:32 IST | gatekeeper | local:todo-marker:target-app/src/formatters.ts:24: diff=true, issueCleared=false, tests=PASS, sonar=NOT_CONFIGURED
+2026-12-23 13:05:32 IST | tests      | local:todo-marker:target-app/src/formatters.ts:24: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 13:05:22 | [2m   Duration [22m 9.64s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 13:05:32 IST | sonarqube  | local:todo-marker:target-app/src/formatters.ts:24: quality gate = NOT_CONFIGURED (bugs=0, smells=0)
+2026-12-23 13:05:32 IST | gatekeeper | Reverted unverified edits in target-app/src/formatters.ts (rollback=true).
+2026-12-23 13:05:32 IST | report     | Cycle #1 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 13:05:32 IST | system     | Sleeping 30m until next cycle (371.7m left in shift).
