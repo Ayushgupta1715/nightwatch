@@ -183,6 +183,40 @@ export class NightWatchCrew {
     const discovered = this.store.mergeDiscoveredTasks(merged);
     this.store.setSnapshot(snapshot);
 
+    // Reconcile previously open SonarQube issues that are now resolved on SonarQube Cloud.
+    if (snapshot.source === "sonarqube-api") {
+      const stillOpenSonarIds = new Set(sonarIssues.map((issue) => issue.id));
+      let resolvedCount = 0;
+      const headSha = getGitHeadSha(this.config.repoRoot);
+      for (const task of this.store.state.tasks) {
+        if (
+          task.source === "sonarqube" &&
+          task.status !== "DONE" &&
+          !stillOpenSonarIds.has(task.id)
+        ) {
+          this.store.updateTask(task.id, {
+            status: "DONE",
+            sonarGateAfter: snapshot.qualityGate,
+            commitSha: headSha,
+            completedAt: new Date().toISOString(),
+            lastError: undefined,
+          });
+          resolvedCount += 1;
+        }
+      }
+      if (resolvedCount > 0) {
+        this.logger.log(
+          "sonarqube",
+          `Reconciled ${resolvedCount} resolved SonarQube Cloud issue(s) -> marked DONE (gate=${snapshot.qualityGate}).`
+        );
+        this.store.recordEvent(
+          "sonarqube",
+          `Verified ${resolvedCount} resolved SonarQube Cloud issue(s) on main (gate=${snapshot.qualityGate}).`,
+          "ok"
+        );
+      }
+    }
+
     this.logger.log(
       "scout",
       `Cycle #${cycle}: SonarQube=${snapshot.qualityGate} (open=${sonarIssues.length}), localAudit=${localIssues.length}, newlyQueued=${discovered}`

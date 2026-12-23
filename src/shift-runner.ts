@@ -11,18 +11,21 @@ import { NightWatchCrew } from "./omega-crew.js";
 import { buildMorningReportMarkdown, writeMorningReports } from "./report.js";
 import type { CheckpointStore } from "./state.js";
 
-function sleepInterruptible(ms: number, shouldStop: () => boolean): Promise<void> {
+function sleepInterruptible(ms: number, shouldStop: () => boolean, onHeartbeat?: () => void): Promise<void> {
   return new Promise((resolve) => {
-    const stepMs = 5_000;
-    let remaining = ms;
+    const wakeAtMs = Date.now() + ms;
+    let nextHeartbeatMs = Date.now() + 5 * 60_000;
     const tick = () => {
-      if (shouldStop() || remaining <= 0) {
+      if (shouldStop() || Date.now() >= wakeAtMs) {
         resolve();
         return;
       }
-      const wait = Math.min(stepMs, remaining);
-      remaining -= wait;
-      setTimeout(tick, wait);
+      if (onHeartbeat && Date.now() >= nextHeartbeatMs) {
+        nextHeartbeatMs = Date.now() + 5 * 60_000;
+        onHeartbeat();
+      }
+      const remaining = Math.max(0, wakeAtMs - Date.now());
+      setTimeout(tick, Math.min(5_000, remaining));
     };
     tick();
   });
@@ -102,7 +105,13 @@ export async function runUnattendedShift(
         "system",
         `Sleeping ${config.shiftCycleIntervalMin}m until next cycle (${remainingMin}m left in shift).`
       );
-      await sleepInterruptible(intervalMs, () => stopRequested);
+      await sleepInterruptible(intervalMs, () => stopRequested, () => {
+        store.save();
+        logger.log(
+          "system",
+          `Heartbeat OK (${((targetMs - (Date.now() - startedMs)) / 60_000).toFixed(1)}m left in shift).`
+        );
+      });
     }
 
     if (!stopRequested) {
