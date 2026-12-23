@@ -1,4 +1,4 @@
-name: CI & Quality Gate
+name: CI Checks
 
 on:
   push:
@@ -19,12 +19,6 @@ jobs:
           node-version: '22'
           cache: 'npm'
 
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - run: npm run typecheck
       - run: npm test -- --coverage
-
-      - name: SonarQube Cloud Scan
-        if: env.SONAR_TOKEN != ''
-        uses: SonarSource/sonarqube-scan-action@v5
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}

@@ -11,7 +11,7 @@
  */
 
 import { spawnSync } from "node:child_process";
-import { mkdirSync } from "node:fs";
+import { existsSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { ChatCompletionsCompatibleProvider, type ModelProvider } from "@future-agi/omega-core";
 import { FileMemoryStore } from "@future-agi/omega-memory";
@@ -57,9 +57,29 @@ function runTestSuite(repoRoot: string): CommandCheckResult {
   };
 }
 
+/** Resolves `git` from fixed, standard OS install locations to avoid unsafe PATH lookup. */
+function resolveGitBinary(): string {
+  const candidates =
+    process.platform === "win32"
+      ? [
+          "C:\\Program Files\\Git\\cmd\\git.exe",
+          "C:\\Program Files\\Git\\bin\\git.exe",
+          "C:\\Program Files (x86)\\Git\\cmd\\git.exe",
+        ]
+      : ["/usr/bin/git", "/usr/local/bin/git", "/opt/homebrew/bin/git"];
+  for (const candidate of candidates) {
+    if (existsSync(candidate)) {
+      return candidate;
+    }
+  }
+  return candidates[0];
+}
+
+const GIT_BIN = resolveGitBinary();
+
 /** Reads current git HEAD commit hash (returns undefined if repo has no commits yet). */
 function getGitHeadSha(repoRoot: string): string | undefined {
-  const probe = spawnSync("git", ["rev-parse", "HEAD"], {
+  const probe = spawnSync(GIT_BIN, ["rev-parse", "HEAD"], {
     cwd: repoRoot,
     encoding: "utf8",
     timeout: 10_000,
@@ -71,7 +91,7 @@ function getGitHeadSha(repoRoot: string): string | undefined {
 
 /** Checks whether the target file has uncommitted edits. */
 function hasWorkingTreeChanges(repoRoot: string, targetFile: string): boolean {
-  const probe = spawnSync("git", ["status", "--porcelain", "--", targetFile], {
+  const probe = spawnSync(GIT_BIN, ["status", "--porcelain", "--", targetFile], {
     cwd: repoRoot,
     encoding: "utf8",
     timeout: 10_000,
@@ -82,7 +102,7 @@ function hasWorkingTreeChanges(repoRoot: string, targetFile: string): boolean {
 
 /** Safely rolls back uncommitted edits only in the specific target file. */
 function rollbackSourceEdits(repoRoot: string, targetFile: string): boolean {
-  const restore = spawnSync("git", ["checkout", "--", targetFile], {
+  const restore = spawnSync(GIT_BIN, ["checkout", "--", targetFile], {
     cwd: repoRoot,
     encoding: "utf8",
     timeout: 15_000,

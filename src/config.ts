@@ -81,6 +81,14 @@ function detectTirionBinary(): string {
   return "tirion";
 }
 
+function stripTrailingSlashes(url: string): string {
+  let end = url.length;
+  while (end > 0 && url.charCodeAt(end - 1) === 47) {
+    end -= 1;
+  }
+  return url.slice(0, end);
+}
+
 export function loadConfig(repoRoot: string = process.cwd()): NightWatchConfig {
   loadDotEnv(repoRoot);
   const runsDir = path.join(repoRoot, "runs");
@@ -96,10 +104,10 @@ export function loadConfig(repoRoot: string = process.cwd()): NightWatchConfig {
     memoryDir: path.join(stateDir, "omega-memory"),
     reportMdFile: path.join(runsDir, "morning-report.md"),
     reportHtmlFile: path.join(runsDir, "morning-report.html"),
-    modelBaseUrl: (process.env.OMEGA_MODEL_BASE_URL ?? "http://127.0.0.1:11434/v1").replace(/\/+$/, ""),
+    modelBaseUrl: stripTrailingSlashes(process.env.OMEGA_MODEL_BASE_URL ?? "http://127.0.0.1:11434/v1"),
     modelName: process.env.OMEGA_MODEL ?? "qwen2.5-coder:3b",
     modelApiKey: process.env.OMEGA_MODEL_API_KEY ?? "ollama",
-    sonarHostUrl: (process.env.SONAR_HOST_URL ?? "https://sonarcloud.io").replace(/\/+$/, ""),
+    sonarHostUrl: stripTrailingSlashes(process.env.SONAR_HOST_URL ?? "https://sonarcloud.io"),
     sonarProjectKey: process.env.SONAR_PROJECT_KEY?.trim() ?? "",
     sonarOrganization: process.env.SONAR_ORGANIZATION?.trim() ?? "",
     sonarToken: process.env.SONAR_TOKEN?.trim() ?? "",

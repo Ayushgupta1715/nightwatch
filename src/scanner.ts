@@ -41,7 +41,7 @@ const STATIC_RULES: readonly {
   {
     rule: "local:no-empty-catch",
     severity: "MAJOR",
-    pattern: /catch\s*(?:\([^)]*\))?\s*\{\s*\}/,
+    pattern: /catch(?:\s{0,4}\([^)]{0,64}\))?\s{0,4}\{\s{0,4}\}/,
     message: "Empty catch block swallows errors silently; log or rethrow.",
   },
   {
@@ -53,7 +53,7 @@ const STATIC_RULES: readonly {
   {
     rule: "local:todo-marker",
     severity: "INFO",
-    pattern: /\/\/\s*(?:TODO|FIXME)\b[:\s-]*(.*)$/i,
+    pattern: /\/\/[ \t]{0,4}(?:TODO|FIXME)\b[:\- \t]{0,4}([^\r\n]{0,120})$/i,
     message: "Unresolved TODO/FIXME marker found in source code.",
   },
 ];

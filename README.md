@@ -1,6 +1,14 @@
 # NightWatch
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Ayushgupta1715_nightwatch&metric=alert_status)](https://sonarcloud.io/project/overview?id=Ayushgupta1715_nightwatch)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 > **An autonomous overnight code-quality & debt-remediation crew built for the [WeMakeDevs Night Shift Hackathon](https://www.wemakedevs.org/hackathons/nightshift).**
+
+- **GitHub:** https://github.com/Ayushgupta1715/nightwatch
+- **SonarQube Cloud:** https://sonarcloud.io/project/overview?id=Ayushgupta1715_nightwatch
+- **Run Log:** [`runs/night-shift.log`](runs/night-shift.log)
+- **Morning Report:** [`runs/morning-report.md`](runs/morning-report.md) | [`runs/morning-report.html`](runs/morning-report.html)
 
 NightWatch runs on **Future AGI Omega**, delegates **every code edit** to **Sonar Tirion** (`tirion --prompt`) through Omega's supervised CLI subagent runtime (Recipe 52), verifies every patch against **Vitest** and **SonarQube Cloud** before accepting it, survives hard process crashes without repeating finished work, and delivers an executive **Morning Shift Brief** (`runs/morning-report.md` + `runs/morning-report.html`).
 
