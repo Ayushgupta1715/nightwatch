@@ -10,3 +10,121 @@
 2026-12-23 13:05:32 IST | gatekeeper | Reverted unverified edits in target-app/src/formatters.ts (rollback=true).
 2026-12-23 13:05:32 IST | report     | Cycle #1 report updated -> runs/morning-report.md & runs/morning-report.html
 2026-12-23 13:05:32 IST | system     | Sleeping 30m until next cycle (371.7m left in shift).
+2026-12-23 13:33:16 IST | system     | === NightWatch Shift shift-2026-12-23-mxztekf6 ===
+2026-12-23 13:33:16 IST | system     | Target duration=6.25h | cycle interval=30m | model=qwen2.5-coder:1.5b | tirion=C:\Users\hp\AppData\Local\Programs\tirion\tirion.exe
+2026-12-23 13:33:18 IST | scout      | Cycle #2: SonarQube=NONE (open=9), localAudit=1, newlyQueued=9
+2026-12-23 13:33:28 IST | planner    | Planned sonar:AaKh5gPOeAohM_m4u_vo: To safely fix the issue, add `--ignore-scripts` to the `scripts` field in `.github/workflows/ci.yml`.
+2026-12-23 13:33:28 IST | tirion     | Dispatching sonar:AaKh5gPOeAohM_m4u_vo (attempt 1/2) via Omega SubagentSupervisor.
+2026-12-23 13:36:24 IST | tirion     | Tirion session subagent_session_0b450847-00f2-4d70-8d3f-e8ba4592d43c finished in 176s.
+2026-12-23 13:36:33 IST | gatekeeper | sonar:AaKh5gPOeAohM_m4u_vo: diff=false, issueCleared=true, tests=PASS, sonar=OK
+2026-12-23 13:36:33 IST | tests      | sonar:AaKh5gPOeAohM_m4u_vo: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 13:36:25 | [2m   Duration [22m 7.42s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 13:36:33 IST | sonarqube  | sonar:AaKh5gPOeAohM_m4u_vo: quality gate = OK (bugs=0, smells=0)
+2026-12-23 13:36:33 IST | report     | Cycle #2 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 13:36:33 IST | system     | Sleeping 30m until next cycle (340.6m left in shift).
+2026-12-23 14:41:03 IST | system     | === NightWatch Shift shift-2026-12-23-mxztekf6 ===
+2026-12-23 14:41:03 IST | system     | Target duration=6.25h | cycle interval=30m | model=qwen2.5-coder:1.5b | tirion=C:\Users\hp\AppData\Local\Programs\tirion\tirion.exe
+2026-12-23 14:41:18 IST | scout      | Cycle #3: SonarQube=UNREACHABLE (open=0), localAudit=1, newlyQueued=0
+2026-12-23 14:41:26 IST | planner    | Planned sonar:AaKh5gPOeAohM_m4u_vo: Add a command-line option to the `npm install` command to ignore lifecycle scripts.
+2026-12-23 14:41:26 IST | tirion     | Dispatching sonar:AaKh5gPOeAohM_m4u_vo (attempt 2/2) via Omega SubagentSupervisor.
+2026-12-23 14:44:29 IST | tirion     | Tirion session subagent_session_714fdde2-9cb6-4478-b9db-086ed7316838 finished in 183s.
+2026-12-23 14:44:37 IST | gatekeeper | sonar:AaKh5gPOeAohM_m4u_vo: diff=false, issueCleared=true, tests=PASS, sonar=OK
+2026-12-23 14:44:37 IST | tests      | sonar:AaKh5gPOeAohM_m4u_vo: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 14:44:30 | [2m   Duration [22m 5.35s[2m (import 97%, tests 2%, transform 1%)[22m
+2026-12-23 14:44:37 IST | sonarqube  | sonar:AaKh5gPOeAohM_m4u_vo: quality gate = OK (bugs=0, smells=0)
+2026-12-23 14:44:37 IST | report     | Cycle #3 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 14:44:37 IST | system     | Sleeping 30m until next cycle (272.6m left in shift).
+2026-12-23 14:49:37 IST | system     | Heartbeat OK (267.6m left in shift).
+2026-12-23 14:54:38 IST | system     | Heartbeat OK (262.6m left in shift).
+2026-12-23 14:59:38 IST | system     | Heartbeat OK (257.6m left in shift).
+2026-12-23 15:04:39 IST | system     | Heartbeat OK (252.5m left in shift).
+2026-12-23 15:09:39 IST | system     | Heartbeat OK (247.5m left in shift).
+2026-12-23 15:14:38 IST | sonarqube  | Reconciled 9 resolved SonarQube Cloud issue(s) -> marked DONE (gate=OK).
+2026-12-23 15:14:38 IST | scout      | Cycle #4: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 15:14:45 IST | planner    | Planned local:todo-marker:target-app/src/formatters.ts:24: Add a null check before accessing `fractionDigits` to avoid errors.
+2026-12-23 15:14:45 IST | tirion     | Dispatching local:todo-marker:target-app/src/formatters.ts:24 (attempt 2/2) via Omega SubagentSupervisor.
+2026-12-23 15:17:39 IST | tirion     | Tirion session subagent_session_1af54756-63e3-486a-a966-23ce63aaafa3 finished in 174s.
+2026-12-23 15:17:49 IST | gatekeeper | local:todo-marker:target-app/src/formatters.ts:24: diff=false, issueCleared=false, tests=PASS, sonar=OK
+2026-12-23 15:17:49 IST | tests      | local:todo-marker:target-app/src/formatters.ts:24: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 15:17:41 | [2m   Duration [22m 7.50s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 15:17:49 IST | sonarqube  | local:todo-marker:target-app/src/formatters.ts:24: quality gate = OK (bugs=0, smells=0)
+2026-12-23 15:17:49 IST | report     | Cycle #4 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 15:17:49 IST | system     | Sleeping 30m until next cycle (239.4m left in shift).
+2026-12-23 15:22:50 IST | system     | Heartbeat OK (234.4m left in shift).
+2026-12-23 15:27:50 IST | system     | Heartbeat OK (229.4m left in shift).
+2026-12-23 15:32:51 IST | system     | Heartbeat OK (224.3m left in shift).
+2026-12-23 15:37:51 IST | system     | Heartbeat OK (219.3m left in shift).
+2026-12-23 15:42:51 IST | system     | Heartbeat OK (214.3m left in shift).
+2026-12-23 15:47:50 IST | scout      | Cycle #5: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 15:47:59 IST | tests      | Cycle #5 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 15:47:51 | [2m   Duration [22m 7.35s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 15:47:59 IST | sonarqube  | Cycle #5 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 15:47:59 IST | report     | Cycle #5 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 15:47:59 IST | system     | Sleeping 30m until next cycle (209.2m left in shift).
+2026-12-23 15:52:59 IST | system     | Heartbeat OK (204.2m left in shift).
+2026-12-23 15:58:00 IST | system     | Heartbeat OK (199.2m left in shift).
+2026-12-23 16:03:00 IST | system     | Heartbeat OK (194.2m left in shift).
+2026-12-23 16:08:01 IST | system     | Heartbeat OK (189.2m left in shift).
+2026-12-23 16:13:01 IST | system     | Heartbeat OK (184.2m left in shift).
+2026-12-23 16:18:00 IST | scout      | Cycle #6: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 16:18:07 IST | tests      | Cycle #6 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 16:18:01 | [2m   Duration [22m 6.48s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 16:18:07 IST | sonarqube  | Cycle #6 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 16:18:07 IST | report     | Cycle #6 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 16:18:07 IST | system     | Sleeping 30m until next cycle (179.1m left in shift).
+2026-12-23 16:23:08 IST | system     | Heartbeat OK (174.1m left in shift).
+2026-12-23 16:28:08 IST | system     | Heartbeat OK (169.1m left in shift).
+2026-12-23 16:33:09 IST | system     | Heartbeat OK (164.0m left in shift).
+2026-12-23 16:38:09 IST | system     | Heartbeat OK (159.0m left in shift).
+2026-12-23 16:43:10 IST | system     | Heartbeat OK (154.0m left in shift).
+2026-12-23 16:48:13 IST | scout      | Cycle #7: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 16:48:21 IST | tests      | Cycle #7 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 16:48:14 | [2m   Duration [22m 6.57s[2m (import 97%, tests 1%, transform 1%, worker 1%)[22m
+2026-12-23 16:48:21 IST | sonarqube  | Cycle #7 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 16:48:21 IST | report     | Cycle #7 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 16:48:21 IST | system     | Sleeping 30m until next cycle (148.8m left in shift).
+2026-12-23 16:53:21 IST | system     | Heartbeat OK (143.8m left in shift).
+2026-12-23 16:58:22 IST | system     | Heartbeat OK (138.8m left in shift).
+2026-12-23 17:03:22 IST | system     | Heartbeat OK (133.8m left in shift).
+2026-12-23 17:08:23 IST | system     | Heartbeat OK (128.8m left in shift).
+2026-12-23 17:13:23 IST | system     | Heartbeat OK (123.8m left in shift).
+2026-12-23 17:18:22 IST | scout      | Cycle #8: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 17:18:32 IST | tests      | Cycle #8 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 17:18:23 | [2m   Duration [22m 8.43s[2m (import 97%, tests 1%, transform 1%, worker 1%)[22m
+2026-12-23 17:18:32 IST | sonarqube  | Cycle #8 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 17:18:32 IST | report     | Cycle #8 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 17:18:32 IST | system     | Sleeping 30m until next cycle (118.7m left in shift).
+2026-12-23 17:23:32 IST | system     | Heartbeat OK (113.7m left in shift).
+2026-12-23 17:28:33 IST | system     | Heartbeat OK (108.6m left in shift).
+2026-12-23 17:33:33 IST | system     | Heartbeat OK (103.6m left in shift).
+2026-12-23 17:38:34 IST | system     | Heartbeat OK (98.6m left in shift).
+2026-12-23 17:43:34 IST | system     | Heartbeat OK (93.6m left in shift).
+2026-12-23 17:48:33 IST | scout      | Cycle #9: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 17:48:43 IST | tests      | Cycle #9 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 17:48:35 | [2m   Duration [22m 8.49s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 17:48:43 IST | sonarqube  | Cycle #9 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 17:48:43 IST | report     | Cycle #9 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 17:48:43 IST | system     | Sleeping 30m until next cycle (88.5m left in shift).
+2026-12-23 17:53:44 IST | system     | Heartbeat OK (83.5m left in shift).
+2026-12-23 17:58:44 IST | system     | Heartbeat OK (78.5m left in shift).
+2026-12-23 18:03:45 IST | system     | Heartbeat OK (73.4m left in shift).
+2026-12-23 18:08:45 IST | system     | Heartbeat OK (68.4m left in shift).
+2026-12-23 18:13:46 IST | system     | Heartbeat OK (63.4m left in shift).
+2026-12-23 18:18:45 IST | scout      | Cycle #10: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 18:18:53 IST | tests      | Cycle #10 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 18:18:46 | [2m   Duration [22m 7.05s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 18:18:53 IST | sonarqube  | Cycle #10 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 18:18:53 IST | report     | Cycle #10 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 18:18:53 IST | system     | Sleeping 30m until next cycle (58.3m left in shift).
+2026-12-23 18:23:54 IST | system     | Heartbeat OK (53.3m left in shift).
+2026-12-23 18:28:54 IST | system     | Heartbeat OK (48.3m left in shift).
+2026-12-23 18:33:55 IST | system     | Heartbeat OK (43.3m left in shift).
+2026-12-23 18:38:55 IST | system     | Heartbeat OK (38.3m left in shift).
+2026-12-23 18:43:56 IST | system     | Heartbeat OK (33.3m left in shift).
+2026-12-23 18:48:54 IST | scout      | Cycle #11: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 18:49:03 IST | tests      | Cycle #11 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 18:48:55 | [2m   Duration [22m 7.41s[2m (import 97%, tests 1%, transform 1%, worker 1%)[22m
+2026-12-23 18:49:03 IST | sonarqube  | Cycle #11 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 18:49:03 IST | report     | Cycle #11 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 18:49:03 IST | system     | Sleeping 30m until next cycle (28.1m left in shift).
+2026-12-23 18:54:03 IST | system     | Heartbeat OK (23.1m left in shift).
+2026-12-23 18:59:04 IST | system     | Heartbeat OK (18.1m left in shift).
+2026-12-23 19:04:04 IST | system     | Heartbeat OK (13.1m left in shift).
+2026-12-23 19:09:05 IST | system     | Heartbeat OK (8.1m left in shift).
+2026-12-23 19:14:05 IST | system     | Heartbeat OK (3.1m left in shift).
+2026-12-23 19:19:04 IST | scout      | Cycle #12: SonarQube=OK (open=0), localAudit=1, newlyQueued=0
+2026-12-23 19:19:13 IST | tests      | Cycle #12 hygiene check: PASSED — [2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m | [2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m | [2m   Start at [22m 19:19:05 | [2m   Duration [22m 7.31s[2m (import 97%, tests 2%, transform 1%, worker 1%)[22m
+2026-12-23 19:19:13 IST | sonarqube  | Cycle #12 gate=OK (bugs=0, vulnerabilities=0, smells=0)
+2026-12-23 19:19:13 IST | report     | Cycle #12 report updated -> runs/morning-report.md & runs/morning-report.html
+2026-12-23 19:19:13 IST | system     | Target shift duration reached (6.28h >= 6.25h). Completing shift.
+2026-12-23 19:19:13 IST | report     | Shift finished cleanly. Final morning report sent.

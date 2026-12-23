@@ -11,7 +11,7 @@
     header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-bottom: 1px solid #1e293b; padding-bottom: 20px; }
     h1 { margin: 0; font-size: 1.7rem; letter-spacing: -0.02em; }
     .sub { color: #94a3b8; font-size: 0.9rem; margin-top: 4px; }
-    .badge { padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 0.85rem; color: #090d16; background: #f59e0b; }
+    .badge { padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 0.85rem; color: #090d16; background: #10b981; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 24px 0; }
     .card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 16px; }
     .kpi { font-size: 1.6rem; font-weight: 700; color: #f8fafc; }
@@ -36,22 +36,22 @@
     <header>
       <div>
         <h1>NightWatch — Morning Shift Brief</h1>
-        <div class="sub">Shift <code>shift-2026-12-23-mxztekf6</code> · 2026-12-23 13:02:11 IST → 2026-12-23 13:05:32 IST</div>
+        <div class="sub">Shift <code>shift-2026-12-23-mxztekf6</code> · 2026-12-23 13:02:11 IST → 2026-12-23 19:19:13 IST</div>
       </div>
-      <div class="badge">Quality Gate: NOT_CONFIGURED</div>
+      <div class="badge">Quality Gate: OK</div>
     </header>
 
     <div class="grid">
-      <div class="card"><div class="label">Shift Duration</div><div class="kpi">0h 03m</div></div>
-      <div class="card"><div class="label">Cycles Run</div><div class="kpi">1</div></div>
+      <div class="card"><div class="label">Shift Duration</div><div class="kpi">6h 17m</div></div>
+      <div class="card"><div class="label">Cycles Run</div><div class="kpi">12</div></div>
       <div class="card"><div class="label">Crashes Survived</div><div class="kpi">0</div></div>
-      <div class="card"><div class="label">Verified Fixes</div><div class="kpi">0</div></div>
-      <div class="card"><div class="label">Escalated</div><div class="kpi">0</div></div>
+      <div class="card"><div class="label">Verified Fixes</div><div class="kpi">9</div></div>
+      <div class="card"><div class="label">Escalated</div><div class="kpi">1</div></div>
     </div>
 
     <section>
       <h2>Shift Event Pulse (hover bars for timestamps)</h2>
-      <svg viewBox="0 0 600 44" width="100%" height="44" role="img" aria-label="Shift event timeline"><rect x="2.0" y="20" width="196.0" height="20" rx="3" fill="#10b981"><title>2026-12-23 13:02:12 IST [scout] Cycle #1 scanned 0 SonarQube + 1 local items (1 new).</title></rect><rect x="202.0" y="20" width="196.0" height="20" rx="3" fill="#10b981"><title>2026-12-23 13:02:22 IST [planner] Planned fix for local:todo-marker:target-app/src/formatters.ts:24 (local:todo-marker).</title></rect><rect x="402.0" y="20" width="196.0" height="20" rx="3" fill="#f59e0b"><title>2026-12-23 13:05:32 IST [gatekeeper] Retrying local:todo-marker:target-app/src/formatters.ts:24 next cycle: File changed but local:todo-marker is still present in target-app/src/formatters.ts.</title></rect></svg>
+      <svg viewBox="0 0 600 44" width="100%" height="44" role="img" aria-label="Shift event timeline"><rect x="2.0" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 13:02:12 IST [scout] Cycle #1 scanned 0 SonarQube + 1 local items (1 new).</title></rect><rect x="22.7" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 13:02:22 IST [planner] Planned fix for local:todo-marker:target-app/src/formatters.ts:24 (local:todo-marker).</title></rect><rect x="43.4" y="20" width="16.7" height="20" rx="3" fill="#f59e0b"><title>2026-12-23 13:05:32 IST [gatekeeper] Retrying local:todo-marker:target-app/src/formatters.ts:24 next cycle: File changed but local:todo-marker is still present in target-app/src/formatters.ts.</title></rect><rect x="64.1" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 13:33:18 IST [scout] Cycle #2 scanned 9 SonarQube + 1 local items (9 new).</title></rect><rect x="84.8" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 13:33:28 IST [planner] Planned fix for sonar:AaKh5gPOeAohM_m4u_vo (githubactions:S6505).</title></rect><rect x="105.4" y="20" width="16.7" height="20" rx="3" fill="#f59e0b"><title>2026-12-23 13:36:33 IST [gatekeeper] Retrying sonar:AaKh5gPOeAohM_m4u_vo next cycle: Tirion exited 0 but made no file edit (local 1.5B model printed text instead of calling patch tool).</title></rect><rect x="126.1" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 14:41:18 IST [scout] Cycle #3 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="146.8" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 14:41:26 IST [planner] Planned fix for sonar:AaKh5gPOeAohM_m4u_vo (githubactions:S6505).</title></rect><rect x="167.5" y="20" width="16.7" height="20" rx="3" fill="#f59e0b"><title>2026-12-23 14:44:37 IST [gatekeeper] Escalated sonar:AaKh5gPOeAohM_m4u_vo after 2 attempt(s): Tirion exited 0 but made no file edit (local 1.5B model printed text instead of calling patch tool).</title></rect><rect x="188.2" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 15:14:38 IST [sonarqube] Verified 9 resolved SonarQube Cloud issue(s) on main (gate=OK).</title></rect><rect x="208.9" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 15:14:38 IST [scout] Cycle #4 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="229.6" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 15:14:45 IST [planner] Planned fix for local:todo-marker:target-app/src/formatters.ts:24 (local:todo-marker).</title></rect><rect x="250.3" y="20" width="16.7" height="20" rx="3" fill="#f59e0b"><title>2026-12-23 15:17:49 IST [gatekeeper] Escalated local:todo-marker:target-app/src/formatters.ts:24 after 2 attempt(s): Tirion exited 0 but made no file edit (local 1.5B model printed text instead of calling patch tool).</title></rect><rect x="271.0" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 15:47:50 IST [scout] Cycle #5 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="291.7" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 15:47:59 IST [gatekeeper] Cycle #5 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect><rect x="312.3" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 16:18:00 IST [scout] Cycle #6 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="333.0" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 16:18:07 IST [gatekeeper] Cycle #6 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect><rect x="353.7" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 16:48:13 IST [scout] Cycle #7 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="374.4" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 16:48:21 IST [gatekeeper] Cycle #7 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect><rect x="395.1" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 17:18:22 IST [scout] Cycle #8 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="415.8" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 17:18:32 IST [gatekeeper] Cycle #8 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect><rect x="436.5" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 17:48:33 IST [scout] Cycle #9 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="457.2" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 17:48:43 IST [gatekeeper] Cycle #9 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect><rect x="477.9" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 18:18:45 IST [scout] Cycle #10 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="498.6" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 18:18:53 IST [gatekeeper] Cycle #10 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect><rect x="519.2" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 18:48:54 IST [scout] Cycle #11 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="539.9" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 18:49:03 IST [gatekeeper] Cycle #11 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect><rect x="560.6" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 19:19:04 IST [scout] Cycle #12 scanned 0 SonarQube + 1 local items (0 new).</title></rect><rect x="581.3" y="20" width="16.7" height="20" rx="3" fill="#10b981"><title>2026-12-23 19:19:13 IST [gatekeeper] Cycle #12 repo healthy (queue empty, tests=PASS, gate=OK).</title></rect></svg>
     </section>
 
     <section>
@@ -71,7 +71,69 @@
       <h2>Shipped & Verified Changes</h2>
       <table>
         <thead><tr><th>Severity</th><th>Location</th><th>Rule</th><th>Tries</th><th>Outcome</th></tr></thead>
-        <tbody><tr><td colspan="5" class="muted">No fixes merged this shift — main branch remained clean.</td></tr></tbody>
+        <tbody><tr>
+        <td><span class="sev sev-major">MAJOR</span></td>
+        <td><code>.github/workflows/ci.yml:22</code></td>
+        <td><code>githubactions:S6505</code></td>
+        <td>2</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-major">MAJOR</span></td>
+        <td><code>.github/workflows/ci.yml:28</code></td>
+        <td><code>githubactions:S7637</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-major">MAJOR</span></td>
+        <td><code>src/config.ts:99</code></td>
+        <td><code>typescript:S8786</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-major">MAJOR</span></td>
+        <td><code>src/config.ts:102</code></td>
+        <td><code>typescript:S8786</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-minor">MINOR</span></td>
+        <td><code>src/omega-crew.ts:62</code></td>
+        <td><code>typescript:S4036</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-minor">MINOR</span></td>
+        <td><code>src/omega-crew.ts:74</code></td>
+        <td><code>typescript:S4036</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-minor">MINOR</span></td>
+        <td><code>src/omega-crew.ts:85</code></td>
+        <td><code>typescript:S4036</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-major">MAJOR</span></td>
+        <td><code>src/scanner.ts:44</code></td>
+        <td><code>typescript:S8786</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr>
+<tr>
+        <td><span class="sev sev-major">MAJOR</span></td>
+        <td><code>src/scanner.ts:56</code></td>
+        <td><code>typescript:S8786</code></td>
+        <td>0</td>
+        <td>Verified (5be5972)</td>
+      </tr></tbody>
       </table>
     </section>
 
@@ -79,7 +141,13 @@
       <h2>Needs Your Coffee Review (Honest Escalations)</h2>
       <table>
         <thead><tr><th>Severity</th><th>Location</th><th>Rule</th><th>Tries</th><th>Why Stopped Safely</th></tr></thead>
-        <tbody><tr><td colspan="5" class="muted">Zero escalations — every check stayed within safety guardrails.</td></tr></tbody>
+        <tbody><tr>
+        <td><span class="sev sev-info">INFO</span></td>
+        <td><code>target-app/src/formatters.ts:24</code></td>
+        <td><code>local:todo-marker</code></td>
+        <td>2</td>
+        <td>Tirion exited 0 but made no file edit (local 1.5B model printed text instead of calling patch tool).</td>
+      </tr></tbody>
       </table>
     </section>
 
